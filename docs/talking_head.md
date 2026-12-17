@@ -147,7 +147,8 @@
 ## Products
 
 - [Meetings are a problem of the past](https://x.com/getpickleai/status/1859284410136465671)  𝕏 
-- [Build immersive AI-generated video experiences in your application](https://www.tavus.io/) 
+- [Build immersive AI-generated video experiences in your application](https://www.tavus.io/)
+- [AIVideoChat — Browser live voice-to-video AI avatars (camera off by default)](https://aivideochat.im/talk-to-ai-avatar) 
 
 ## Misc
 
